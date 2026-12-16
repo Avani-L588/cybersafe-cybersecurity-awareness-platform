@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: 'Poppins', 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  :focus-visible {
+    outline: 2px solid #2563EB;
+    outline-offset: 2px;
+  }
+}
+
+.bg-cyber-hero {
+  background: radial-gradient(circle at 85% 20%, rgba(34, 211, 238, 0.14), transparent 40%),
+    radial-gradient(circle at 15% 80%, rgba(59, 130, 246, 0.18), transparent 45%),
+    linear-gradient(135deg, #0B1220 0%, #111C35 55%, #162544 100%);
+}
+
+.bg-cyber-grid {
+  background-image: linear-gradient(to right, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
